@@ -1,0 +1,42 @@
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+#bio {
+    background-color: 1a1a1a;
+    padding: 20px;
+}
+
+#bio p {
+    color: #dcdcdc;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #0000ff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+section {
+    background-color: #151515;
+    border-radius: 12px;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0, 4);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
